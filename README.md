@@ -1,82 +1,88 @@
-## Hi there, I'm Hussam Alraggad
+<p align="center">
+  <img src="assets/hero.svg" alt="Hussam Alraggad — Software Engineer / Researcher. An animated field-notes banner with an Incognito ID card holding the blinking mustache-and-glasses mark." width="100%">
+</p>
 
-### Software Engineer | Front-end Developer | UX/UI Designer
+**Software Engineer / Researcher** — I build local-first tools, shipped web products, and interfaces that respect the people using them.
 
-Building practical, scalable solutions with clean architecture and readable code.
-
-![Profile views](https://komarev.com/ghpvc/?username=HussamAlraggad&label=Profile%20views&color=0e75b6&style=flat)
-
----
-
-## About Me
-
-- I build modern web applications and software solutions with a focus on quality and maintainability.
-- I care about clean architecture, readable code, and real-world impact.
-- I am open to collaborating on meaningful projects across frontend, design, and AI-augmented tools.
-- Continuing my journey through the 42 curriculum at 42 Amman, and a participant in the 42 Asia Hackathon in Bangkok, Thailand.
+[Portfolio](https://hussam-alraggad-portfolio.netlify.app/) · [All links](https://hussamalraggad.github.io/my_link_tree/) · [Email](mailto:hussamraedalraggad@gmail.com)
 
 ---
 
-## Featured Projects
+## 01 // WHOAMI
 
-### [Portfolio](https://github.com/HussamAlraggad/portfolio_04)
-My personal portfolio built with Astro, showcasing my work and projects.
-`Astro` `Tailwind CSS`
+I'm Hussam Alraggad, a software engineer and researcher working across AI-assisted development, local-first research tools, and front-end craft.
 
-### [Fashion Store](https://github.com/HussamAlraggad/fashion_store_v1)
-A modern fashion e-commerce storefront built with TypeScript and React.
-`TypeScript` `React` `Next.js`
+- **Now:** building local AI research tools and exploring development graphs for AI-assisted coding.
+- **Also:** 42 Amman curriculum · 42 Asia Hackathon, Bangkok.
+- **Open to:** internships, research collaborations, and front-end or AI engineering work.
 
-### [Mini Wiki 2.0](https://github.com/HussamAlraggad/mini_wiki_2.0)
-An intelligent co-researcher tool powered by Go, designed to assist with research workflows.
-`Go` `AI`
-
-### [OS Geeks Hub](https://github.com/HussamAlraggad/os_geeks_hub_02)
-A platform to help users find the best operating system for their needs.
-`Astro` `TypeScript`
+I care about clean architecture, readable code, and real-world impact.
 
 ---
 
-## Tech Stack
+## 02 // FIELD WORK
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+Four shipped builds. Each one is live and the code is one click away.
 
-### Frameworks
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-### AI & Research
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
-### Tools & IDEs
-![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white)
-![Fish](https://img.shields.io/badge/Fish-34C534?style=for-the-badge&logo=fish&logoColor=white)
-
-### OS & Distros
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Pop OS](https://img.shields.io/badge/Pop_OS-48B9C7?style=for-the-badge&logo=pop-os&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hussamalraggad.github.io/my_link_tree/"><img src="assets/projects/my_link_tree.jpg" alt="My Link Tree — a warm-paper contact sheet of links" width="100%"></a>
+<h3>My Link Tree</h3>
+<p>A one-page contact sheet for every channel: warm paper, six numbered frames, no JavaScript, under 100 KB.</p>
+<p><code>HTML</code> <code>CSS</code> · <a href="https://hussamalraggad.github.io/my_link_tree/">Live</a> · <a href="https://github.com/HussamAlraggad/my_link_tree">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://school-lms-template.netlify.app/"><img src="assets/projects/school_lms_template.jpg" alt="School Learning Platform — bilingual Arabic and English sign-in screen" width="100%"></a>
+<h3>School Learning Platform</h3>
+<p>A bilingual Arabic and English school platform: role-based dashboards for students, teachers, and admins, plus homework, timed quizzes, materials, and exam schedules.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>PocketBase</code> · <a href="https://school-lms-template.netlify.app/">Live</a> · <a href="https://github.com/HussamAlraggad/school_lms_template">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://maison-furrure.netlify.app/"><img src="assets/projects/fashion_store_v1.jpg" alt="Maison Fourrure — luxury fashion storefront hero" width="100%"></a>
+<h3>Maison Fourrure</h3>
+<p>An age-gated luxury fur boutique prototype: collection browsing, cart, and sign-in, built for stakeholder review.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>Tailwind CSS</code> · <a href="https://maison-furrure.netlify.app/">Live</a> · <a href="https://github.com/HussamAlraggad/fashion_store_v1">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://os-geeks-hub.netlify.app/"><img src="assets/projects/os_geeks_hub_02.jpg" alt="OS Geeks Hub — operating-system comparison homepage" width="100%"></a>
+<h3>OS Geeks Hub</h3>
+<p>An operating-system comparison wiki that ends at the source of truth: the project's own docs or ISO download.</p>
+<p><code>Astro</code> <code>TypeScript</code> · <a href="https://os-geeks-hub.netlify.app/">Live</a> · <a href="https://github.com/HussamAlraggad/os_geeks_hub_02">Code</a></p>
+</td>
+</tr>
+</table>
 
 ---
 
-## Connect with Me
+## 03 // RESEARCH NOTES
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HussamAlraggad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussam-al-raggad/)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/HussamAlraggad)
-[![Instagram](https://img.shields.io/badge/Instagram-F100F0?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hussam.alraggad.designs)
+Research is part of the job, not a side quest.
 
-Email: hussamraedalraggad@gmail.com
+### Local AI Research TUI
+
+[mini_wiki_3.0](https://github.com/HussamAlraggad/mini_wiki_3.0) turns a terminal into a private data analyst: pick a CSV, JSON, Excel, or Parquet file, profile the schema, ask for cleaning or analysis in plain language, and watch a local model write and run the Pandas script. No browser, no notebook, no cloud, no API keys.
+
+`Go` `Python` `Ollama` · [Code](https://github.com/HussamAlraggad/mini_wiki_3.0)
+
+### Development Graph for AI-Assisted Coding
+
+[Research repo](https://github.com/HussamAlraggad/evo_graph_pms) — working title, research and build in progress. One development graph as the system of record: the IDE is the authoring surface, and the board is a projection of the same graph. The checkpoint core is scaffolded as a VS Code extension with tests.
+
+`TypeScript` `VS Code extension` `Research` · [Code](https://github.com/HussamAlraggad/evo_graph_pms)
+
+---
+
+## 04 // LOADOUT
+
+<img src="assets/loadout.svg" alt="Technical loadout: TypeScript, JavaScript, Python, Go, C, Dart; React, Next.js, Astro, Tailwind CSS, Flutter; Ollama, Hugging Face; Arch Linux, VS Code, OpenCode" width="100%">
+
+---
+
+## 05 // OPEN CHANNELS
+
+[Email](mailto:hussamraedalraggad@gmail.com) · [GitHub](https://github.com/HussamAlraggad) · [LinkedIn](https://www.linkedin.com/in/hussam-al-raggad/) · [Dribbble](https://dribbble.com/HussamAlraggad) · [Behance](https://www.behance.net/HussamAlraggad) · [Instagram](https://www.instagram.com/hussam.alraggad.designs)
+
+All links in one place: [hussamalraggad.github.io/my_link_tree](https://hussamalraggad.github.io/my_link_tree/)
