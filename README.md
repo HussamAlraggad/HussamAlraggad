@@ -12,11 +12,9 @@
 
 I'm Hussam Alraggad, a software engineer and researcher working across AI-assisted development, local-first research tools, and front-end craft.
 
-- **Now:** building local AI research tools and exploring development graphs for AI-assisted coding.
-- **Also:** 42 Amman curriculum · 42 Asia Hackathon, Bangkok.
-- **Open to:** internships, research collaborations, and front-end or AI engineering work.
+<img src="assets/about.svg" alt="git log --graph: building local-first AI research tools + dev graphs (HEAD -> main); researching AI-assisted software engineering and local LLMs; 42 Amman curriculum + 42 Asia Hackathon, Bangkok; open to internships, research collaborations, and engineering work; init: clean architecture, readable code, real-world impact." width="100%">
 
-I care about clean architecture, readable code, and real-world impact.
+Open to internships, research collaborations, and front-end or AI engineering work.
 
 ---
 
@@ -77,7 +75,7 @@ Research is part of the job, not a side quest.
 
 ## 04 // LOADOUT
 
-<img src="assets/loadout.svg" alt="Technical loadout: TypeScript, JavaScript, Python, Go, C, Dart; React, Next.js, Astro, Tailwind CSS, Flutter; Ollama, Hugging Face; Arch Linux, VS Code, OpenCode" width="100%">
+<img src="assets/loadout.svg" alt="Technical loadout: sixteen tool tiles — TypeScript, JavaScript, Python, Go, C, Dart, Ollama, NotebookLM, React, Next.js, Astro, Tailwind CSS, Flutter, Arch Linux, VS Code, OpenCode" width="100%">
 
 ---
 
@@ -86,3 +84,5 @@ Research is part of the job, not a side quest.
 [Email](mailto:hussamraedalraggad@gmail.com) · [GitHub](https://github.com/HussamAlraggad) · [LinkedIn](https://www.linkedin.com/in/hussam-al-raggad/) · [Dribbble](https://dribbble.com/HussamAlraggad) · [Behance](https://www.behance.net/HussamAlraggad) · [Instagram](https://www.instagram.com/hussam.alraggad.designs)
 
 All links in one place: [hussamalraggad.github.io/my_link_tree](https://hussamalraggad.github.io/my_link_tree/)
+
+<img src="assets/footer.svg" alt="Terminal footer: git push origin main, a row of squares filling to 100 percent, and Everything up-to-date." width="100%">
