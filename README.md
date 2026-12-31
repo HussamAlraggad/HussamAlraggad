@@ -4,7 +4,7 @@
 
 **Software Engineer / Researcher** — I build local-first tools, shipped web products, and interfaces that respect the people using them.
 
-[Portfolio](https://hussam-alraggad-portfolio.netlify.app/) · [All links](https://hussamalraggad.github.io/my_link_tree/) · [Email](mailto:hussamraedalraggad@gmail.com)
+[Portfolio](https://hussamalraggad.github.io/my_link_tree/) · [Email](mailto:hussamraedalraggad@gmail.com)
 
 <img src="assets/portrait.svg" alt="Contribution-square portrait: a 40 by 40 grid of warm squares draws Hussam's face from one photo, next to the pixel-grid name HUSSAM lighting up out of random contribution noise. Software Engineer / Researcher." width="100%">
 
